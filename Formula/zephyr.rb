@@ -1,23 +1,23 @@
 class Zephyr < Formula
   desc "CLI tool for Zephyr Scale API"
   homepage "https://github.com/bun913/zephyr-cli"
-  version "1.2.6"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/bun913/zephyr-cli/releases/download/v#{version}/zephyr-macos-arm64"
-      sha256 "7525a307a99f47281cd7993b187c83cce9ed1235af487f52dad01f58758edb6d"
+      sha256 "1c0f4f2142fb845f06a13164db3268fda866ddb12f5f447ccac3ff1a7df54b8e"
     end
     on_intel do
       url "https://github.com/bun913/zephyr-cli/releases/download/v#{version}/zephyr-macos-x64"
-      sha256 "3976e45043966401252291d19f7c0bbf0bc479e038a4813da461c16842f2c86b"
+      sha256 "aaaaec3022ec3ecc3c4729ea5e93ec5f50aed9449eae60325435bfa99a77ac5e"
     end
   end
 
   on_linux do
     url "https://github.com/bun913/zephyr-cli/releases/download/v#{version}/zephyr-linux-x64"
-    sha256 "f0e0a84fa62e90473609af05af86283c1dc942ee795cea34ff9a6e6679af067f"
+    sha256 "4880b7c4a55551ea77fb73c507ac59dc1f555a9d922c826fb5e053538bee6fe6"
   end
 
   def install
